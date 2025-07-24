@@ -14,11 +14,11 @@
   },
   "license": "UNLICENSED",
   "scripts": {
-    "build": "rescript build -with-deps",
+    "build": "rescript build",
     "postinstall": "node ./postinstall.js",
-    "watch": "rescript build -with-deps -w"
+    "watch": "rescript watch"
   },
   "devDependencies": {
-    "rescript": "^11.1.1"
+    "rescript": "^12.0.0-beta.2"
   }
 }

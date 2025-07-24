@@ -14,8 +14,5 @@
   "warnings": {
     "number": "+A-4-9-40-42-44-102-103-21",
     "error": "+A"
-  },
-  "bsc-flags": [
-    "-bs-super-errors"
-  ]
+  }
 }
